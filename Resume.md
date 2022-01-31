@@ -10,8 +10,8 @@ Skills
 * 	Teamwork
 * 	Time Management
 * 	Python -Novice
-* 	Computer Building
-Experience
+* 	Computer Building Experience
+
 JUN 2016 – PRESENT
 Aircraft Hydraulics Specialist / United States Air Force
 Front-line supervisor over three to five employees for my shift. Ensuring proper time management and safety of employees come first. Troubleshoots, removes, repairs, replaces, and tests malfunctioning components. Inspects aircraft hydraulic systems and components.
